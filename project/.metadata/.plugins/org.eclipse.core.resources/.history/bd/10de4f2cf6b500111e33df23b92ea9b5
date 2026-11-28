@@ -1,0 +1,5 @@
+package soa.filter;
+
+public class JwtFilter {
+
+}

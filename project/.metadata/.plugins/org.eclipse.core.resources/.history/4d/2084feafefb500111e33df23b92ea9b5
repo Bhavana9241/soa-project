@@ -1,0 +1,34 @@
+package soa.controller;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import soa.service.JwtService;
+
+import java.util.Map;
+
+@RestController
+@RequestMapping("auth")
+public class AuthController {
+
+    JwtService JS;
+
+    public AuthController(JwtService JS) {
+        this.JS = JS;
+    }
+
+    @PostMapping("login")
+    public Object login(@RequestBody Map<String, String> data) {
+
+        String username = data.get("username");
+
+        String token = JS.generateToken(username);
+
+        return Map.of(
+            "code", 200,
+            "token", token
+        );
+    }
+}

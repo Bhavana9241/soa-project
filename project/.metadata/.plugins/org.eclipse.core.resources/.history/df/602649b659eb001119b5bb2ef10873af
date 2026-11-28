@@ -1,0 +1,14 @@
+spring.application.name=PaymentService
+server.port=8005
+
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.datasource.url=jdbc:postgresql://localhost:5433/project
+spring.datasource.username=postgres
+spring.datasource.password=post
+
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true

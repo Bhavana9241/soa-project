@@ -1,0 +1,14 @@
+spring.application.name=PaymentService
+server.port=8003
+
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka/
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true
+
+spring.datasource.url=jdbc:mysql://localhost:3306/cravedash_db
+spring.datasource.username=postgres
+spring.datasource.password=jaya1276
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect

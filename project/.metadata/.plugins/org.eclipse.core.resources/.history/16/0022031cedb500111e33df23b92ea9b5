@@ -1,0 +1,10 @@
+spring.application.name=PAYMENTSERVICE
+server.port=8003
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.datasource.url=jdbc:postgresql://localhost:5432/cravedash_db
+spring.datasource.username=postgres
+spring.datasource.password=jaya1276
+#JPA Configuration
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
